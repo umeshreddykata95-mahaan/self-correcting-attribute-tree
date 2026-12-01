@@ -25,7 +25,7 @@ photos before it is used, built from three machines:
 
 No class, breed or attribute name is hard-coded anywhere in the method.
 
-## Run everything with one command
+## Run everything with one command for part 1
 
 ```bash
 bash run_all.sh
