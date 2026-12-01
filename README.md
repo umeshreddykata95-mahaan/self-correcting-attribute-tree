@@ -36,12 +36,14 @@ downloads the Oxford-IIIT Pet dataset (~800 MB, public, no login) and runs the
 whole Part 1 pipeline, printing the final results table at the end. The full
 output is also saved to `part1_output.log`.
 
-**In Google Colab** — upload `SCAT_source_2301109.zip` with the file browser on
-the left, then run this single cell:
+**In Google Colab** — one cell, nothing to upload:
 
 ```python
-!unzip -q -o SCAT_source_2301109.zip && bash SCAT_source_2301109/run_all.sh
+!git clone -q https://github.com/umeshreddykata95-mahaan/self-correcting-attribute-tree
+!bash self-correcting-attribute-tree/run_all.sh
 ```
+
+Part 2 is the same, with `run_part2.sh` in place of `run_all.sh`.
 
 For speed, pick **Runtime → Change runtime type → T4 GPU** first. It also runs
 on CPU, only slower. Nothing is read from a private drive or machine.
